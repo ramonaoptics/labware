@@ -1,0 +1,73 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ramonaoptics/labware/main/labware/labware.v1.schema.json",
+    "name": "Genesee GenClone 25-107 24 well",
+    "number_of_wells": 24,
+    "manufacturer": "Genesee Scientific",
+    "author": "Ramona Optics",
+    "last_updated": "2026-12-03T00:00:00Z",
+    "part_number": "25-107",
+    "web_reference": "https://www.geneseesci.com/product/genclone-cell-culture-plates/",
+    "drawing_reference": "https://geneseesci.asset.akeneo.cloud/Technical_Documents/media/GenCloneTCPlatesPDS.pdf",
+    "applications": [
+        "cell culture"
+    ],
+    "outer_plate_dimensions": {
+        "length": 0.12802,
+        "width": 0.08574,
+        "height": 0.0202,
+        "height_with_lid": 0.0227,
+        "skirt_height": 0.0114,
+        "upper_outline": [
+            [
+                0.00202,
+                0.0019
+            ],
+            [
+                0.12616,
+                0.0019
+            ],
+            [
+                0.12616,
+                0.07781
+            ],
+            [
+                0.12013,
+                0.08388
+            ],
+            [
+                0.00202,
+                0.08388
+            ]
+        ]
+    },
+    "well_dimensions": {
+        "pitch": 0.0192,
+        "rows": 4,
+        "columns": 6,
+        "shape": "circle",
+        "diameter": 0.0157,
+        "diameter_top": 0.0166,
+        "depth": 0.0172,
+        "bottom_shape": "flat",
+        "working_volume_min": 0.00038,
+        "working_volume_max": 0.00057,
+        "bottom_color": "clear",
+        "bottom_material": "polystyrene",
+        "bottom_thickness": 0.00207,
+        "bottom_elevation": 0.00093,
+        "floor_height": 0.003,
+        "wall_material": "polystyrene",
+        "wall_color": "clear",
+        "surface_treatments": [
+            "tissue culture",
+            "untreated"
+        ]
+    },
+    "alignment_reference": {
+        "origin_reference": "A1 well center",
+        "offset_from_left_edge": 0.01601,
+        "offset_from_top_edge": 0.01406,
+        "z_reference": "top surface of plate"
+    },
+    "notes": "Genesee Scientific GenClone 24 well tissue culture plate, cat# 25-107 (surface treated, registered here); 25-102 is the non-treated sibling on the same mould and drawing, and 25-107MP is the sleeved (5 per sleeve) packaging of 25-107. GPPS (general purpose polystyrene) plate and lid, flat-bottom round wells, sterilized by irradiation (SAL 10^-6, ISO 11137), not autoclavable, DNase/RNase free, non-pyrogenic, lid with notched corners (lid not modeled). SOURCE: every printed value is from the 'Product Specification Sheet, 24 Well Tissue Culture Plates' page (page 3 of 6) of Genesee's family PDS GenCloneTCPlatesPDS.pdf (PDF created 2026-08-14, downloaded 2026-12-03). The dimensions are a drawing image with no text layer; they were read off renders of the page at 600 and 1200 dpi. Units in meters. PRINTED: plate footprint 128.02 x 85.74 mm +/-0.2 (the 'Plate' view; the 'Lid' view gives 127.61 x 85.24 mm for the lid, not used) - note this footprint is 0.26 mm larger in each direction than the ANSI/SLAS 127.76 x 85.48 mm, as the vendor drawing prints it. Plate height without lid 20.2 mm +/-0.15; assembled plate + lid 22.7 mm (Features list). Pitch 19.2 mm in both directions on a 4 x 6 grid (not the 19.3 mm common on other 24-well plates). A1 well centre 16.01 mm from the left edge and 14.06 mm from the top edge; both margins are symmetric (16.01 mm right, 14.08 mm bottom), so the offsets do not depend on which way round the plate sits. WELLS: the section carries diameter 15.7 mm at the floor end and 16.6 mm at the rim end of the well (the section is drawn rotated 90 degrees with the plate underside on the left, as on the rest of this PDS), so 'diameter' (bottom) is 15.7 mm and 'diameter_top' (opening) 16.6 mm. The growth area of 1.93 cm^2 implies a 15.68 mm floor, consistent with the 15.7 mm bottom. Well depth 17.2 mm, floor to rim. Max volume 3.5 mL, working volume 0.38-0.57 mL per well. BOTTOM: 'bottom_thickness' 2.07 mm is the printed dimension that brackets the hatched well floor in the section; it is printed but the floor is drawn thinner than that (about 1.2-1.6 mm when scaled against the 20.2 mm plate height), so the printed value is used and the discrepancy is noted. 'floor_height' 3.0 mm is DERIVED as plate height minus well depth (20.2 - 17.2; the section draws the well rim level with the plate top), and 'bottom_elevation' 0.93 mm is DERIVED as floor_height minus bottom_thickness. SCALED OFF THE DRAWING (assumed to scale; plan view calibrated at 15.85 px/mm horizontally from the 128.02 mm length and 15.83 px/mm vertically from the 85.74 mm width at 1200 dpi, cross-checked against the 5 x 19.2 mm and 3 x 19.2 mm well-centre spans within 0.4 %; section calibrated from the 20.2 mm height at about 15.9 px/mm): 'skirt_height' 11.4 mm +/-0.3 mm, from the section through a column (long sides only): the outer wall steps in 11.4 mm above the resting plane, by about 2.0 mm, on both the row-A and row-D sides. The drawing has no end elevation, so the skirt height at the two short ends is not shown and is assumed the same. The skirt outline itself (outermost line of the plan) is a plain rounded rectangle and is not recorded. 'upper_outline' is the first line inside the footprint in the plan view, which the section shows to be the body above the skirt step: inset 2.02 mm at the left, 1.86 mm at the right, 1.90 mm at the top and 1.86 mm at the bottom (+/-0.2 mm, line width and spread between sides), with a 45 degree chamfer at the bottom-right (row D, column 6 as drawn) corner of legs 6.0 mm and 6.1 mm (+/-0.3 mm). Its other three corners are small radii, recorded here as square corners. The outer skirt is not chamfered; only the body above it is. The drawing does not label the wells, so the chamfer's corner assumes the drawing is viewed with A1 at the top left. Use 'pitch' and the origin reference to compute all well centres."
+}
