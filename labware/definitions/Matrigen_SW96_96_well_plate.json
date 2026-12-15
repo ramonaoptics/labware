@@ -1,0 +1,46 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ramonaoptics/labware/main/labware/labware.v1.schema.json",
+    "name": "Matrigen Softwell SW96 96 well",
+    "number_of_wells": 96,
+    "manufacturer": "Matrigen Life Technologies",
+    "author": "Ramona Optics",
+    "last_updated": "2026-12-15T00:00:00Z",
+    "part_number": "SW96",
+    "web_reference": "https://store.matrigen.com/products/softwell-96",
+    "drawing_reference": "https://cdn.shopify.com/s/files/1/0094/2482/files/reemplazo1.006.png",
+    "applications": [
+        "cell culture",
+        "imaging"
+    ],
+    "outer_plate_dimensions": {
+        "length": 0.1278,
+        "width": 0.0855,
+        "height": 0.01435,
+        "height_with_lid": 0.01655
+    },
+    "well_dimensions": {
+        "pitch": 0.009,
+        "rows": 8,
+        "columns": 12,
+        "shape": "circle",
+        "diameter": 0.0069,
+        "top_shape": "circle",
+        "diameter_top": 0.0069,
+        "depth": 0.0112,
+        "bottom_shape": "flat",
+        "bottom_color": "clear",
+        "bottom_material": "polystyrene",
+        "wall_material": "polystyrene",
+        "wall_color": "clear",
+        "surface_treatments": [
+            "hydrogel"
+        ]
+    },
+    "alignment_reference": {
+        "origin_reference": "A1 well center",
+        "offset_from_left_edge": 0.0144,
+        "offset_from_top_edge": 0.0111,
+        "z_reference": "top surface of plate"
+    },
+    "notes": "Matrigen Softwell 96 (SKU SW96): a 96 well polystyrene plate with a polyacrylamide-type hydrogel of chosen stiffness bound to the floor of every well, made to order (product page). One geometry for every stiffness and coating Matrigen sells under SW96. NOT the sibling Softwell 96 Glass (store.matrigen.com/products/softwell-96-glass), which is a different plate and is not covered here.\n\nSOURCES: Matrigen publishes no data sheet or engineering drawing; every number is printed on two dimensioned figures on the store product page, retrieved 2026-12-15: the plan view https://cdn.shopify.com/s/files/1/0094/2482/files/reemplazo1.006.png and the side section https://cdn.shopify.com/s/files/1/0094/2482/files/Softwell96crosssection.jpg. Plan view: footprint 127.8 +/- 0.4 x 85.5 +/- 0.4 mm; pitch 9 mm both ways; A1 centre 14.4 mm from the left edge and 11.1 mm from the top edge (arrows drawn from the corner to the A1 centre, horizontal and vertical respectively). Section: plate height without lid 14.35 +/- 0.2 mm, with lid 16.55 +/- 0.4 mm, well opening 6.9 +/- 0.2 mm (dimensioned at the rim), well depth 11.2 +0.15/-0.25 mm, pitch 9 mm.\n\nNOT PUBLISHED: the well bottom diameter. Matrigen prints only the 6.9 mm opening, so diameter (the bottom) is set to the same 6.9 mm, i.e. the well is recorded as straight; a moulded 96 well usually tapers a few tenths of a millimetre, so the true bottom is probably slightly smaller. Not scaled off the figures: they are product-page illustrations, not titled CAD drawings, and the plan view is not to scale (its pitch scales to about 9.45 mm against the printed 9 mm). Also not published, so left out: floor thickness and refractive index, hydrogel thickness, skirt geometry, working volume, sterility. The FAQ (matrigen.com/info/faqs) says only that the hydrogel and substrate together are within the focal range of 40X objectives. DERIVED, for reference only: plate height minus well depth gives a floor top about 3.15 mm above the resting plane, assuming the well rim is level with the plate top as drawn.\n\nbottom_color clear: the FAQ says the hydrogels are transparent and compatible with brightfield and phase contrast, and the product photo (https://cdn.shopify.com/s/files/1/0094/2482/files/Softwell96lidfoto.jpg) shows a clear plate and clear lid. Units in meters."
+}
