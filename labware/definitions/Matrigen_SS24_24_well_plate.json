@@ -1,0 +1,44 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ramonaoptics/labware/main/labware/labware.v1.schema.json",
+    "name": "Matrigen Softslip SS24 24 well",
+    "number_of_wells": 24,
+    "manufacturer": "Matrigen Life Technologies",
+    "author": "Ramona Optics",
+    "last_updated": "2026-12-15T00:00:00Z",
+    "part_number": "SS24",
+    "web_reference": "https://store.matrigen.com/products/soft-slip-24",
+    "drawing_reference": "https://cdn.shopify.com/s/files/1/0094/2482/files/reemplazo1.004_328e7e74-30c1-47dd-b75f-c438b7aa76b2.png",
+    "applications": [
+        "cell culture",
+        "imaging"
+    ],
+    "outer_plate_dimensions": {
+        "length": 0.1278,
+        "width": 0.0852,
+        "height": 0.02025,
+        "height_with_lid": 0.02245
+    },
+    "well_dimensions": {
+        "pitch": 0.0186,
+        "rows": 4,
+        "columns": 6,
+        "shape": "circle",
+        "diameter": 0.0162,
+        "top_shape": "circle",
+        "diameter_top": 0.0162,
+        "depth": 0.01705,
+        "bottom_shape": "flat",
+        "bottom_material": "polystyrene",
+        "wall_material": "polystyrene",
+        "surface_treatments": [
+            "hydrogel"
+        ]
+    },
+    "alignment_reference": {
+        "origin_reference": "A1 well center",
+        "offset_from_left_edge": 0.0154,
+        "offset_from_top_edge": 0.0147,
+        "z_reference": "top surface of plate"
+    },
+    "notes": "Matrigen Softslip 24 (SKU SS24): a 24 well polystyrene plate with one 12 mm round #1 glass coverslip in each well, a hydrogel of chosen stiffness bound to the coverslip (product page). Made to order; one geometry for every stiffness and coating Matrigen sells under SS24.\n\nSOURCES: Matrigen publishes no data sheet or engineering drawing; every number is printed on three dimensioned figures on the store product page, retrieved 2026-12-15: the plan view https://cdn.shopify.com/s/files/1/0094/2482/files/reemplazo1.004_328e7e74-30c1-47dd-b75f-c438b7aa76b2.png, the side section with a detail of the well floor https://cdn.shopify.com/s/files/1/0094/2482/files/SS24_Gel_Thickness.png, and the coverslip layout https://cdn.shopify.com/s/files/1/0094/2482/files/SOFTSLIP24NUMEROS.001.png. Plan view: footprint 127.8 +/- 0.4 x 85.2 +/- 0.4 mm; pitch 18.6 mm both ways; A1 centre 15.4 +/- 0.2 mm from the left edge and 14.7 +/- 0.2 mm from the top edge. Section: plate height without lid 20.25 +/- 0.3 mm, with lid 22.45 mm, well opening 16.2 +/- 0.2 mm (dimensioned at the rim), well depth 17.05 +0.15/-0.25 mm, pitch 18.6 mm. Floor detail: #1 coverslip 0.13-0.16 mm, hydrogel about 0.1-0.2 mm on top of it. Coverslip layout: coverslip 12 mm across, hydrogel spot 9 mm across, both centred in the well.\n\nA1 IS NOT CENTRED ALONG THE LENGTH: with the printed numbers the right margin (last column centre to right edge) is 127.8 - 15.4 - 5 x 18.6 = 19.4 mm against 15.4 mm on the left, while the rows are centred (14.7 mm both ends). The figures draw the same asymmetry (the plan view's margins and the section's right-hand end both put about 19.5 mm beyond the last column), so the printed value is kept; it is worth confirming on a plate in hand.\n\nWELL vs SAMPLE: diameter, depth and the A1 offsets describe the plastic well. The cells grow on the 9 mm hydrogel spot on a 12 mm coverslip lying on the well floor, so the sample occupies only the central 9 mm of each 16.2 mm well, and the sample surface sits about 0.23-0.36 mm (coverslip plus gel) above the plastic floor. Imaging from below goes through the polystyrene floor, then the coverslip, then the gel.\n\nNOT PUBLISHED: the well bottom diameter, so diameter (the bottom) is set to the printed 16.2 mm opening, i.e. the well is recorded as straight. Not scaled off the figures: they are product-page illustrations, not titled CAD drawings. Also not published, so left out: plastic floor thickness, floor and wall colour (no photograph of the SS24 plate; the FAQ says the hydrogels are compatible with brightfield and phase contrast, implying a clear floor), skirt geometry, working volume, sterility. DERIVED, for reference only: plate height minus well depth gives the plastic floor top about 3.2 mm above the resting plane, assuming the well rim is level with the plate top as drawn. Units in meters."
+}

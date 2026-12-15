@@ -998,6 +998,20 @@ def test_physical_constraints_assumptions() -> None:
         ('Ibidi_82426_24_well_plate.json', 'Ibidi mu-Plate 82426 24 well', 24, 4, 6),
         ('Ibidi_80636_6_well_plate.json', 'Ibidi mu-Plate 80636 6 well', 6, 2, 3),
         (
+            'Matrigen_SW96_96_well_plate.json',
+            'Matrigen Softwell SW96 96 well',
+            96,
+            8,
+            12,
+        ),
+        (
+            'Matrigen_SS24_24_well_plate.json',
+            'Matrigen Softslip SS24 24 well',
+            24,
+            4,
+            6,
+        ),
+        (
             'Corning_3830_384_well_plate.json',
             'Corning 3830 384 well spheroid',
             384,
