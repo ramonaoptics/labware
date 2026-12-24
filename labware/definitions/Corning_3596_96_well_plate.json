@@ -1,0 +1,51 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ramonaoptics/labware/main/labware/labware.v1.schema.json",
+    "name": "Corning 3596 96 well",
+    "number_of_wells": 96,
+    "manufacturer": "Corning Life Sciences",
+    "author": "Ramona Optics",
+    "last_updated": "2026-12-24T00:00:00Z",
+    "part_number": "3596",
+    "web_reference": "https://ecatalog.corning.com/life-sciences/b2c/US/en/Microplates/Assay-Microplates/96-Well-Microplates/Corning%C2%AE-96-well-Clear-Polystyrene-Microplates/p/3596",
+    "drawing_reference": "https://www.corning.com/catalog/cls/documents/drawings/MicroplateDimensions96-384-1536.pdf",
+    "applications": [
+        "cell culture",
+        "imaging"
+    ],
+    "outer_plate_dimensions": {
+        "length": 0.12776,
+        "width": 0.08548,
+        "height": 0.01422,
+        "skirt_height": 0.006096
+    },
+    "well_dimensions": {
+        "pitch": 0.009,
+        "rows": 8,
+        "columns": 12,
+        "shape": "circle",
+        "top_shape": "circle",
+        "diameter": 0.00635,
+        "diameter_top": 0.00686,
+        "depth": 0.01067,
+        "working_volume_min": 7.5e-05,
+        "working_volume_max": 0.0002,
+        "bottom_shape": "flat",
+        "bottom_color": "clear",
+        "bottom_material": "polystyrene",
+        "bottom_thickness": 0.00127,
+        "bottom_elevation": 0.00226,
+        "floor_height": 0.00355,
+        "wall_material": "polystyrene",
+        "wall_color": "clear",
+        "surface_treatments": [
+            "tissue culture"
+        ]
+    },
+    "alignment_reference": {
+        "origin_reference": "A1 well center",
+        "offset_from_left_edge": 0.0143,
+        "offset_from_top_edge": 0.0112,
+        "z_reference": "top surface of plate"
+    },
+    "notes": "Corning 96 well clear polystyrene plate, flat clear bottom, tissue-culture treated, with lid, sterile (gamma irradiated), individually wrapped, 1 per pack, 50 per case. Units in meters. The controlling document is the Corning family sheet 'Microplate Dimensions 96/384/1536' (no revision or date printed), row '96 well flat bottom' under 'Solid black, white, and clear polystyrene plates', which names 3596 explicitly; no dimension here was measured on a 3596. From that row: well spacing (pitch) 9 mm; A1 well center 14.3 mm from the left edge (Corning 'A1 column offset') and 11.2 mm from the top edge ('A1 row offset'); well depth 10.67 mm; well diameter 6.86 mm at the top and 6.35 mm at the bottom (the sheet does not say in words the well is round; inferred from its 'top/bottom' diameter column, against the '(width)' annotation on its square 384-well rows, and from the product photo); flange/skirt height 6.096 mm; stack height 12.97 mm; well bottom thickness 1.27 mm; 'distance to bottom of plate' 2.26 mm, recorded as bottom_elevation (underside of the well bottom above the resting plane); 'well bottom elevation' 3.55 mm, recorded as floor_height. These do not quite close: 2.26 + 1.27 = 3.53 mm, not 3.55 mm; each is recorded as printed. Well bottom area 0.3165 cm^2, which gives a bottom diameter of 6.35 mm, agreeing with the printed one; total well volume 360 uL. Plate footprint 127.76 x 85.48 mm and height without lid 14.22 mm per the Corning and Falcon Microplates Selection Guide (CLS-C-DL-MP-014 REV7, 7/17), which gives them for Corning 96-well polystyrene microplates and lists 3596 among them; the family sheet rounds this to 127.8 x 85.5 x 14.2 mm. Working volume 75-200 uL per the catalog page (recommended medium volume 100-200 uL; cell growth area 0.32 cm^2 approx.). Height with lid is not recorded: neither the family sheet nor the guide gives it, and the Corning Product Description for 3596 could not be retrieved. The sheet draws no outline, so none is recorded for the skirt or the body. Corning lists 3599, 3300 (CellBIND) and 3474 (ultra-low attachment) on the same row of the sheet, with the same dimensions. Use 'pitch' and origin reference to compute all well centers."
+}
