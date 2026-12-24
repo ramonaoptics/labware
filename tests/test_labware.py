@@ -917,6 +917,7 @@ def test_physical_constraints_assumptions() -> None:
             6,
         ),
         ('Corning_351146_6_well_plate.json', 'Corning Falcon 351146 6 well', 6, 2, 3),
+        ('Corning_353046_6_well_plate.json', 'Corning Falcon 353046 6 well', 6, 2, 3),
         ('Corning_3527_24_well_plate.json', 'Corning Costar 3527 24 well', 24, 4, 6),
         (
             'Corning_3337_24_well_plate.json',
